@@ -52,7 +52,7 @@ Home row mods are only active on the right hand for that layer. This allows long
 
 The functions layer is designed to resemble the numbers layer as close as possible. Function keys past `F9` were placed in regards to ergonomics.
 
-The `F13` and `F14` keys are available as dedicated mute and deafen shortcuts on Discord.
+On the left-hand side of the functions layer, `F9` can be used as a Discord mute shortcut when configured in Discord.
 
 A Bluetooth management key is made available on that layer to cycle through profiles or to clear the current one when the `Shift` key is held.
 
