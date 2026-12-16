@@ -9,7 +9,8 @@ This is my personal [ZMK firmware](https://github.com/zmkfirmware/zmk/) configur
 - Provides mirrored layers to complement mouse usage;
 - Built for the Canadian French Windows layout;
 - Uses helper macros from
-  [zmk-nodefree-config](https://github.com/urob/zmk-nodefree-config).
+  [zmk-nodefree-config](https://github.com/urob/zmk-nodefree-config);
+- Previously had dedicated gaming layers, now replaced by my [Challenger gaming keypad](https://github.com/kevinpastor/challenger).
 
 ## Layers
 
