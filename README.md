@@ -5,7 +5,6 @@ This is my personal [ZMK firmware](https://github.com/zmkfirmware/zmk/) configur
 ## Features
 
 - Integrates [the nice!view Elemental module](https://github.com/kevinpastor/nice-view-elemental) for custom display;
-- Has gaming layers crafted for FPS games;
 - Implements [urob's "timer-less" home row mods](https://github.com/urob/zmk-config);
 - Provides mirrored layers to complement mouse usage;
 - Built for the Canadian French Windows layout;
@@ -18,8 +17,6 @@ This is my personal [ZMK firmware](https://github.com/zmkfirmware/zmk/) configur
 
 ![Standard layers preview](./assets/standard-keymap.png)
 *Layout preview generated on [keyboard-layout-editor.com](http://www.keyboard-layout-editor.com/#/gists/14c5c6b4de6c618dfc265b5b77a0cff0)*
-
-The overall design of the standard layers has been greatly influenced by the gaming layers described below. The reasoning behind this is to keep the same muscle memory across both groups of layers.
 
 Home row mods are setup to use the right variant of the modifiers on the right hand side to allow to switch hand if the modifier was pressed using a finger on the wrong hand. The right hand side `Alt` is the exception to this to avoid having `AltGr` registered with the Canadian French Windows layout.
 
@@ -55,20 +52,11 @@ Home row mods are only active on the right hand for that layer. This allows long
 
 The functions layer is designed to resemble the numbers layer as close as possible. Function keys past `F9` were placed in regards to ergonomics.
 
-The `F13` and `F14` keys are available as dedicated mute and deafen shortcuts on Discord. They are positioned and accessed exactly the same on the gaming layers.
+The `F13` and `F14` keys are available as dedicated mute and deafen shortcuts on Discord.
 
 A Bluetooth management key is made available on that layer to cycle through profiles or to clear the current one when the `Shift` key is held.
 
 Home row mods are not active for that layer. Instead, the left hand side provides the modifier keys "as is" to be able to access them instantly without having to wait for the home row mods timeout. This is useful for side-scrolling with `Shift` and the scroll wheel or for zooming on a page with `Ctrl` and the scroll wheel.
-
-### Gaming Layers
-
-![Gaming layers preview](./assets/gaming-keymap.png)
-*Layout preview generated on [keyboard-layout-editor.com](http://www.keyboard-layout-editor.com/#/gists/9b497751bc9a9fc18a86e876f723288d)*
-
-To avoid having to remap every game because of Colemak-DH layout, the gaming layers are set up with QWERTY. The catch: the left-hand side is shifted right by one key to center the navigation keys (WASD) on the home row keys. This leads to better ergonomics at the expense of key compromises: some alpha keys are repositioned on another layer.
-
-To switch to the gaming layers (G) from the standard layers, hold the leftmost thumb key and tap the rightmost thumb key. Repeat the same action to return to the standard layers (S).
 
 ## References
 
@@ -80,6 +68,10 @@ To switch to the gaming layers (G) from the standard layers, hold the leftmost t
 - [urob's configuration](https://github.com/urob/zmk-config)
 
 ## Changelog
+
+### 2026-12-16
+
+- Removed the gaming layers. Gaming is now handled by [Challenger](https://github.com/kevinpastor/challenger), my dedicated gaming keypad.
 
 ### 2025-04-15
 
