@@ -10,7 +10,7 @@ This is my personal [ZMK firmware](https://github.com/zmkfirmware/zmk/) configur
 - Built for the Canadian French Windows layout;
 - Uses helper macros from
   [zmk-nodefree-config](https://github.com/urob/zmk-nodefree-config);
-- Previously had dedicated gaming layers, now replaced by my [Challenger gaming keypad](https://github.com/kevinpastor/challenger).
+- Previously had a dedicated gaming layers, but has now been replaced by my [Challenger gaming keypad](https://github.com/kevinpastor/challenger).
 
 ## Layers
 
@@ -53,7 +53,7 @@ Home row mods are only active on the right hand for that layer. This allows long
 
 The functions layer is designed to resemble the numbers layer as close as possible. Function keys past `F9` were placed in regards to ergonomics.
 
-On the left-hand side of the functions layer, `F9` can be used as a Discord mute shortcut when configured in Discord.
+On the left-hand side of the functions layer, `F9` can be used as a Discord mute shortcut when configured in the app.
 
 A Bluetooth management key is made available on that layer to cycle through profiles or to clear the current one when the `Shift` key is held.
 
